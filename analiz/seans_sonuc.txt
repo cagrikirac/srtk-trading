@@ -1,0 +1,63 @@
+sahte
+ASIL HAFTASONU 1 24sa                  1186 islem net  -0.152 t= -2.15 | maliyetsiz  -0.048 +-0.071
+ASIL XAGUSD ASYA ASYA                   699 islem net  -1.558 t= -0.51 | maliyetsiz   1.805 +-3.043
+ASIL XAUUSD ASYA ASYA                   491 islem net  -1.620 t= -0.69 | maliyetsiz   1.501 +-2.341
+gercek
+ASIL HAFTASONU 1 24sa                   885 islem net  -0.346 t= -1.11 | maliyetsiz  -0.119 +-0.311
+ASIL XAGUSD ASYA ASYA                   687 islem net  -9.974 t= -3.98 | maliyetsiz  -5.488 +-2.508
+ASIL XAUUSD ASYA ASYA                   477 islem net  -3.817 t= -2.48 | maliyetsiz  -1.334 +-1.539
+yan  HAFTASONU 0 24sa                  4584 islem net  -0.348 t= -3.27 | maliyetsiz  -0.153 +-0.106
+yan  HAFTASONU 0 4sa                   4643 islem net  -0.161 t= -2.83 | maliyetsiz   0.035 +-0.057
+yan  HAFTASONU 0 Cuma                  4570 islem net   0.018 t=  0.08 | maliyetsiz   0.213 +-0.227
+yan  HAFTASONU 1 4sa                    893 islem net  -0.282 t= -1.23 | maliyetsiz  -0.056 +-0.229
+yan  HAFTASONU 1 Cuma                   865 islem net   0.332 t=  0.52 | maliyetsiz   0.558 +-0.632
+yan  HAFTASONU 2 24sa                   297 islem net   0.110 t=  0.21 | maliyetsiz   0.342 +-0.524
+yan  HAFTASONU 2 4sa                    301 islem net  -0.731 t= -1.41 | maliyetsiz  -0.498 +-0.519
+yan  HAFTASONU 2 Cuma                   297 islem net   2.339 t=  2.10 | maliyetsiz   2.572 +-1.112
+yan  XAGUSD ABD ABD +short             1265 islem net  -7.953 t= -2.74 | maliyetsiz  -3.312 +-2.905
+yan  XAGUSD ABD ABD                     634 islem net  -6.488 t= -1.35 | maliyetsiz  -1.861 +-4.806
+yan  XAGUSD ABD ASYA +short            1300 islem net  -3.388 t= -1.49 | maliyetsiz   1.162 +-2.276
+yan  XAGUSD ABD ASYA                    659 islem net  -3.770 t= -1.17 | maliyetsiz   0.764 +-3.222
+yan  XAGUSD ABD AVRUPA +short          1361 islem net  -2.569 t= -1.38 | maliyetsiz   2.019 +-1.860
+yan  XAGUSD ABD AVRUPA                  691 islem net  -2.905 t= -1.41 | maliyetsiz   1.667 +-2.065
+yan  XAGUSD ASYA ABD +short            1295 islem net  -3.041 t= -0.85 | maliyetsiz   1.506 +-3.574
+yan  XAGUSD ASYA ABD                    628 islem net  -3.185 t= -0.65 | maliyetsiz   1.371 +-4.928
+yan  XAGUSD ASYA ASYA +short           1403 islem net  -9.603 t= -5.34 | maliyetsiz  -5.119 +-1.798
+yan  XAGUSD ASYA AVRUPA +short         1420 islem net  -6.191 t= -4.22 | maliyetsiz  -1.703 +-1.467
+yan  XAGUSD ASYA AVRUPA                 696 islem net  -6.041 t= -3.05 | maliyetsiz  -1.550 +-1.979
+yan  XAGUSD AVRUPA ABD +short          1355 islem net  -2.833 t= -0.99 | maliyetsiz   1.755 +-2.875
+yan  XAGUSD AVRUPA ABD                  691 islem net  -2.853 t= -0.68 | maliyetsiz   1.680 +-4.205
+yan  XAGUSD AVRUPA ASYA +short         1414 islem net  -3.621 t= -1.93 | maliyetsiz   0.867 +-1.880
+yan  XAGUSD AVRUPA ASYA                 718 islem net  -4.032 t= -1.60 | maliyetsiz   0.417 +-2.528
+yan  XAGUSD AVRUPA AVRUPA +short       1475 islem net -10.382 t= -4.82 | maliyetsiz  -5.858 +-2.154
+yan  XAGUSD AVRUPA AVRUPA               746 islem net -11.282 t= -3.02 | maliyetsiz  -6.801 +-3.734
+yan  XAGUSD herzaman ABD               1365 islem net  -4.397 t= -1.36 | maliyetsiz   0.192 +-3.238
+yan  XAGUSD herzaman ASYA              1425 islem net  -4.843 t= -3.22 | maliyetsiz  -0.355 +-1.506
+yan  XAGUSD herzaman AVRUPA            1492 islem net  -5.706 t= -2.73 | maliyetsiz  -1.180 +-2.087
+yan  XAUUSD ABD ABD +short              939 islem net  -2.064 t= -1.09 | maliyetsiz   0.447 +-1.898
+yan  XAUUSD ABD ABD                     464 islem net  -0.517 t= -0.20 | maliyetsiz   1.981 +-2.622
+yan  XAUUSD ABD ASYA +short             932 islem net  -1.042 t= -0.84 | maliyetsiz   1.452 +-1.237
+yan  XAUUSD ABD ASYA                    466 islem net  -0.040 t= -0.02 | maliyetsiz   2.443 +-1.824
+yan  XAUUSD ABD AVRUPA +short           968 islem net  -2.686 t= -2.16 | maliyetsiz  -0.176 +-1.243
+yan  XAUUSD ABD AVRUPA                  483 islem net  -2.895 t= -1.84 | maliyetsiz  -0.397 +-1.575
+yan  XAUUSD ASYA ABD +short             933 islem net  -1.119 t= -0.45 | maliyetsiz   1.375 +-2.490
+yan  XAUUSD ASYA ABD                    462 islem net  -0.440 t= -0.13 | maliyetsiz   2.046 +-3.277
+yan  XAUUSD ASYA ASYA +short            957 islem net  -5.043 t= -3.89 | maliyetsiz  -2.551 +-1.296
+yan  XAUUSD ASYA AVRUPA +short          966 islem net  -2.695 t= -2.52 | maliyetsiz  -0.201 +-1.070
+yan  XAUUSD ASYA AVRUPA                 484 islem net  -3.018 t= -1.92 | maliyetsiz  -0.531 +-1.575
+yan  XAUUSD AVRUPA ABD +short           971 islem net  -0.136 t= -0.08 | maliyetsiz   2.375 +-1.747
+yan  XAUUSD AVRUPA ABD                  514 islem net   0.475 t=  0.18 | maliyetsiz   2.982 +-2.643
+yan  XAUUSD AVRUPA ASYA +short          963 islem net  -2.554 t= -2.39 | maliyetsiz  -0.060 +-1.068
+yan  XAUUSD AVRUPA ASYA                 506 islem net  -1.388 t= -1.05 | maliyetsiz   1.104 +-1.324
+yan  XAUUSD AVRUPA AVRUPA +short        999 islem net  -2.917 t= -2.50 | maliyetsiz  -0.409 +-1.169
+yan  XAUUSD AVRUPA AVRUPA               526 islem net  -3.578 t= -2.02 | maliyetsiz  -1.072 +-1.773
+yan  XAUUSD herzaman ABD                971 islem net  -1.728 t= -0.83 | maliyetsiz   0.782 +-2.082
+yan  XAUUSD herzaman ASYA               966 islem net  -1.261 t= -1.13 | maliyetsiz   1.233 +-1.112
+yan  XAUUSD herzaman AVRUPA            1004 islem net  -3.232 t= -2.64 | maliyetsiz  -0.723 +-1.223
+islem 297 farkli hafta sonu 72 toplam 694.6
+2022-09-22 6 parite, toplam katkisi % 35
+2020-03-19 8 parite, toplam katkisi % 25
+2021-11-25 15 parite, toplam katkisi % 20
+2022-09-01 8 parite, toplam katkisi % 16
+en iyi 3 hafta sonu cikinca net 0.52 t 0.77
+hafta basi ortalama 2.03 t 1.95

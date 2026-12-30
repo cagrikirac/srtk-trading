@@ -1,0 +1,8 @@
+TLT ayin ilk is gunu ham ort % -0.208
+  ortusmeyen rastgele pencerelerin % 100.0 inden iyi; ortalamalari yillik % -0.02 asil 5.43
+  ayni ayin diger pencerelerinden fark t= 3.02
+  en iyi 5 ay cikinca yillik net % 3.0
+IEF ayin ilk is gunu ham ort % -0.176
+  ortusmeyen rastgele pencerelerin % 100.0 inden iyi; ortalamalari yillik % 0.13 asil 3.07
+  ayni ayin diger pencerelerinden fark t= 3.62
+  en iyi 5 ay cikinca yillik net % 1.29

@@ -1,0 +1,36 @@
+sahte
+ASIL COKUS 4 yari         2481 islem net -0.094 t= -4.61 | maliyetsiz -0.052 +-0.020
+ASIL EMA100 2.0         382371 islem net -0.174 t=-41.89 | maliyetsiz -0.001 +-0.004
+ASIL FOMC FAIZ             706 islem net -0.135 t= -1.33 | maliyetsiz -0.030 +-0.101
+ASIL FOMC TUTANAK          541 islem net -0.045 t= -0.93 | maliyetsiz  0.097 +-0.048
+ASIL PARABOL 2.0          9988 islem net -0.205 t=-14.13 | maliyetsiz  0.024 +-0.015
+ASIL RSI 10 2.0            845 islem net -0.242 t= -4.70 | maliyetsiz -0.078 +-0.052
+yan  COKUS 3 yari         7216 islem net -0.067 t= -6.18 | maliyetsiz -0.011 +-0.011
+yan  COKUS 5 yari         1068 islem net -0.033 t= -1.32 | maliyetsiz  0.001 +-0.025
+yan  EMA100 1.0         382371 islem net -0.175 t=-56.75 | maliyetsiz -0.003 +-0.003
+yan  EMA100 3.0         382371 islem net -0.173 t=-34.08 | maliyetsiz -0.000 +-0.005
+yan  PARABOL 1.0          9988 islem net -0.229 t=-20.79 | maliyetsiz  0.001 +-0.011
+yan  PARABOL 3.0          9988 islem net -0.213 t=-12.26 | maliyetsiz  0.016 +-0.017
+yan  RSI 10 1.0            845 islem net -0.181 t= -5.32 | maliyetsiz -0.016 +-0.034
+yan  RSI 10 3.0            845 islem net -0.197 t= -3.15 | maliyetsiz -0.032 +-0.062
+yan  RSI 15 1.0           5535 islem net -0.194 t=-14.08 | maliyetsiz  0.002 +-0.014
+yan  RSI 15 2.0           5535 islem net -0.195 t=-10.13 | maliyetsiz  0.000 +-0.019
+yan  RSI 15 3.0           5535 islem net -0.194 t= -7.58 | maliyetsiz  0.002 +-0.026
+gercek
+ASIL COKUS 4 yari         3587 islem net -0.100 t= -4.58 | maliyetsiz -0.047 +-0.022
+ASIL EMA100 2.0         391223 islem net -0.236 t=-35.38 | maliyetsiz -0.056 +-0.007
+ASIL FOMC FAIZ             688 islem net  0.058 t=  0.26 | maliyetsiz  0.175 +-0.221
+ASIL FOMC TUTANAK          503 islem net  0.169 t=  1.60 | maliyetsiz  0.311 +-0.106
+ASIL PARABOL 2.0         11037 islem net -0.210 t=-14.24 | maliyetsiz  0.014 +-0.015
+ASIL RSI 10 2.0           1310 islem net -0.178 t= -3.68 | maliyetsiz -0.025 +-0.048
+yan  COKUS 3 yari         9134 islem net -0.104 t= -7.51 | maliyetsiz -0.037 +-0.014
+yan  COKUS 5 yari         1604 islem net -0.097 t= -2.61 | maliyetsiz -0.054 +-0.037
+yan  EMA100 1.0         391223 islem net -0.221 t=-47.91 | maliyetsiz -0.041 +-0.005
+yan  EMA100 3.0         391223 islem net -0.246 t=-27.43 | maliyetsiz -0.066 +-0.009
+yan  PARABOL 1.0         11037 islem net -0.234 t=-19.04 | maliyetsiz -0.010 +-0.012
+yan  PARABOL 3.0         11037 islem net -0.214 t=-13.32 | maliyetsiz  0.010 +-0.016
+yan  RSI 10 1.0           1310 islem net -0.160 t= -3.78 | maliyetsiz -0.008 +-0.042
+yan  RSI 10 3.0           1310 islem net -0.167 t= -3.28 | maliyetsiz -0.015 +-0.051
+yan  RSI 15 1.0           7611 islem net -0.192 t=-11.25 | maliyetsiz -0.012 +-0.017
+yan  RSI 15 2.0           7611 islem net -0.191 t= -8.52 | maliyetsiz -0.010 +-0.022
+yan  RSI 15 3.0           7611 islem net -0.182 t= -7.60 | maliyetsiz -0.001 +-0.024

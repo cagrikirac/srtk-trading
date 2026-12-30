@@ -1,0 +1,26 @@
+TLT ay 47 2026-11-30
+  ASIL 5 gun  5 bp yillik % 2.76 Sharpe  0.46 t= 0.90 artida %49 dusus %6.1
+  yan  5 gun  2 bp yillik % 3.48 Sharpe  0.57 t= 1.14 artida %49 dusus %5.8
+  yan  5 gun 10 bp yillik % 1.56 Sharpe  0.26 t= 0.51 artida %47 dusus %6.9
+  yan   1 gun  5 bp yillik %-0.90 Sharpe -0.32 t=-0.64 artida %45 dusus %9.9
+  yan   2 gun  5 bp yillik % 1.09 Sharpe  0.31 t= 0.61 artida %53 dusus %6.1
+  yan   3 gun  5 bp yillik %-0.16 Sharpe -0.04 t=-0.07 artida %57 dusus %9.1
+  yan   7 gun  5 bp yillik % 1.99 Sharpe  0.29 t= 0.57 artida %51 dusus %7.5
+  yan  10 gun  5 bp yillik %-1.38 Sharpe -0.18 t=-0.36 artida %47 dusus %12.4
+  al-tut (yaklasik temettulu) yillik %-6.09 Sharpe -0.43
+  pencere sondan kac gun once bitiyor (0=asil), yillik brut %: {0: 4.0, 2: 0.9, 4: -2.7, 6: -5.3, 8: -2.7, 10: -5.3, 12: -1.4, 14: -2.4}
+  sans kontrolu: rastgele pencerelerin %98.6'inden iyi
+  yillar %: {2023: -1.9, 2024: 5.4, 2025: 10.8, 2026: -3.3}
+IEF ay 47 2026-11-30
+  yan  5 gun  5 bp yillik % 1.51 Sharpe  0.53 t= 1.05 artida %53 dusus %2.4
+  yan  5 gun  2 bp yillik % 2.23 Sharpe  0.78 t= 1.55 artida %53 dusus %2.1
+  yan  5 gun 10 bp yillik % 0.31 Sharpe  0.11 t= 0.22 artida %51 dusus %4.0
+  yan   1 gun  5 bp yillik %-0.33 Sharpe -0.28 t=-0.55 artida %47 dusus %3.5
+  yan   2 gun  5 bp yillik % 0.61 Sharpe  0.33 t= 0.66 artida %51 dusus %2.2
+  yan   3 gun  5 bp yillik % 0.28 Sharpe  0.14 t= 0.28 artida %51 dusus %3.3
+  yan   7 gun  5 bp yillik % 1.35 Sharpe  0.40 t= 0.80 artida %51 dusus %3.4
+  yan  10 gun  5 bp yillik %-0.81 Sharpe -0.21 t=-0.41 artida %49 dusus %8.0
+  al-tut (yaklasik temettulu) yillik %-3.31 Sharpe -0.47
+  pencere sondan kac gun once bitiyor (0=asil), yillik brut %: {0: 2.7, 2: 0.8, 4: -1.6, 6: -2.7, 8: -1.8, 10: -2.5, 12: -0.6, 14: -1.9}
+  sans kontrolu: rastgele pencerelerin %99.8'inden iyi
+  yillar %: {2023: -1.9, 2024: 1.7, 2025: 6.1, 2026: -0.0}

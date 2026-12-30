@@ -1,0 +1,11 @@
+ASIL                  191 ay net % 6.42/yil Sharpe  0.71 t= 2.84 artida %63 dusus %8.9 | yari-yari % 2.38, fark t= 2.74 | IWM secilen ay 75
+  yillar %: {2007: 0.8, 2008: 35.5, 2009: 0.6, 2010: -1.9, 2011: 18.1, 2012: 9.8, 2013: 1.3, 2014: 1.0, 2015: -2.2, 2016: 7.9, 2017: 3.3, 2018: 8.7, 2019: 3.8, 2020: 7.2, 2021: 6.8, 2022: 1.6}
+  yalniz IWM aylari ort % 1.008 yalniz IEF aylari ort % 0.229
+  her ay IWM/her ay IEF yillik % 2.33 2.42
+  karistirmalarin % 99.74 inden iyi
+maliyet 2 kat         191 ay net % 5.22/yil Sharpe  0.58 t= 2.31 artida %60 dusus %9.7 | yari-yari % 1.18, fark t= 2.74 | IWM secilen ay 75
+1 gun gec sinyal      191 ay net % 6.46/yil Sharpe  0.74 t= 2.95 artida %63 dusus %11.6 | yari-yari % 2.38, fark t= 2.77 | IWM secilen ay 75
+3 gun                 191 ay net % 3.71/yil Sharpe  0.51 t= 2.05 artida %61 dusus %12.5 | yari-yari % 0.96, fark t= 2.34 | IWM secilen ay 74
+7 gun                 191 ay net % 6.64/yil Sharpe  0.74 t= 2.96 artida %60 dusus %13.1 | yari-yari % 1.45, fark t= 3.23 | IWM secilen ay 77
+  en iyi 5 ay cikinca yillik % 3.19 t 2.08
+2010 sonrasi          156 ay net % 5.03/yil Sharpe  0.82 t= 2.97 artida %63 dusus %5.8 | yari-yari % 1.89, fark t= 2.37 | IWM secilen ay 61

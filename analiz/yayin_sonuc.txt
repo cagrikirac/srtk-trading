@@ -1,0 +1,39 @@
+
+SINAV 2013-01 - 2026-11
+A momentum long/short      yilda %  5.5  bono ustu %  4.1  oynaklik %10.0  Sharpe  0.41  t  1.53  en buyuk dusus % 17  arti ay %53
+SPY tut                    yilda % 14.4  bono ustu % 12.7  oynaklik %14.1  Sharpe  0.90  t  3.35  en buyuk dusus % 24  arti ay %69
+1. sart KALDI, 2. sart KALDI
+  ilk yari Sharpe 0.53, ikinci yari 0.28
+  2020: strateji %3, SPY %18  2022: strateji %15, SPY %-18
+
+SINAV 2008-01 - 2026-11
+B Faber                    yilda %  4.9  bono ustu %  3.7  oynaklik % 6.7  Sharpe  0.54  t  2.36  en buyuk dusus % 11  arti ay %64
+B olcusu (5 ETF tut)       yilda %  5.7  bono ustu %  4.9  oynaklik %12.4  Sharpe  0.40  t  1.73  en buyuk dusus % 44  arti ay %63
+SPY tut                    yilda % 10.9  bono ustu % 10.2  oynaklik %15.6  Sharpe  0.65  t  2.83  en buyuk dusus % 48  arti ay %66
+1. sart GECTI, 2. sart GECTI
+  ilk yari Sharpe 0.51, ikinci yari 0.57
+  2008: strateji %-3, SPY %-37  2020: strateji %4, SPY %18  2022: strateji %-5, SPY %-18
+
+SINAV 2015-01 - 2026-11
+C cift momentum            yilda %  7.1  bono ustu %  5.6  oynaklik %12.8  Sharpe  0.44  t  1.52  en buyuk dusus % 21  arti ay %64
+C olcusu (60/40)           yilda %  8.6  bono ustu %  6.7  oynaklik % 9.8  Sharpe  0.68  t  2.36  en buyuk dusus % 20  arti ay %69
+SPY tut                    yilda % 13.1  bono ustu % 11.4  oynaklik %14.9  Sharpe  0.76  t  2.64  en buyuk dusus % 24  arti ay %68
+1. sart KALDI, 2. sart KALDI
+  ilk yari Sharpe 0.31, ikinci yari 0.58
+  2020: strateji %2, SPY %18  2022: strateji %-17, SPY %-18
+2008-01 2027-01
+  Faber                    yilda %  4.9  bono ustu %  3.7  oynaklik % 6.7  Sharpe  0.54  t  2.36  en buyuk dusus % 11  arti ay %64
+  5 ETF tut                yilda %  5.7  bono ustu %  4.9  oynaklik %12.4  Sharpe  0.40  t  1.73  en buyuk dusus % 44  arti ay %63
+  Sharpe farki +0.15, %90 araligi -0.17 .. +0.42
+2010-01 2027-01
+  Faber                    yilda %  4.9  bono ustu %  3.5  oynaklik % 6.6  Sharpe  0.53  t  2.18  en buyuk dusus % 11  arti ay %65
+  5 ETF tut                yilda %  7.2  bono ustu %  6.1  oynaklik %10.6  Sharpe  0.57  t  2.35  en buyuk dusus % 18  arti ay %65
+  Sharpe farki -0.04, %90 araligi -0.28 .. +0.20
+2010-01 2018-07
+  Faber                    yilda %  3.8  bono ustu %  3.7  oynaklik % 6.6  Sharpe  0.55  t  1.62  en buyuk dusus % 11  arti ay %63
+  5 ETF tut                yilda %  6.4  bono ustu %  6.4  oynaklik % 9.3  Sharpe  0.68  t  2.00  en buyuk dusus % 13  arti ay %63
+  Sharpe farki -0.13, %90 araligi -0.42 .. +0.18
+2018-07 2027-01
+  Faber                    yilda %  6.0  bono ustu %  3.4  oynaklik % 6.7  Sharpe  0.50  t  1.46  en buyuk dusus %  6  arti ay %67
+  5 ETF tut                yilda %  8.0  bono ustu %  5.7  oynaklik %11.8  Sharpe  0.48  t  1.41  en buyuk dusus % 18  arti ay %66
+  Sharpe farki +0.02, %90 araligi -0.33 .. +0.33

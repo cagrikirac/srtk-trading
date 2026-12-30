@@ -1,0 +1,19 @@
+gun 2511 ['2016-12-29', '2249.26'] ['2026-12-24', '7430.93'] | en buyuk gunluk % 12.8 2020-03-16 | en buyuk bosluk 4
+MT5 IWM ile gunluk getiri korelasyonu 0.8658 2501 gun
+   ornek: ay 2019-08 sinyal 1 ay sonu getirisi % -1.5 sonraki ay % -1.86
+   ornek: ay 2022-02 sinyal -1 ay sonu getirisi % 1.89 sonraki ay % -3.03
+2017-2019 (kontrol) ay 35 long ay 16
+  ASIL net      yillik %  1.87 Sharpe  0.16 t= 0.26 artida ay %43 dusus %13.0
+  yalniz long   yillik %  8.01 Sharpe  1.13 t= 1.93 artida ay %37 dusus %6.6
+  al-tut        yillik % 12.61 Sharpe  1.03 t= 1.75 artida ay %83 dusus %14.5
+  alfa yillik %4.90 t=0.72 beta -0.24 | sinyal-getiri korelasyonu -0.24
+  sans kontrolu: karistirmalarin %63'inden iyi
+  yillar strateji/al-tut %: {2017: (3, 17), 2018: (15, -6), 2019: (-12, 26)}
+2020-2026 SINAV ay 83 long ay 33
+  ASIL net      yillik %  0.67 Sharpe  0.04 t= 0.11 artida ay %49 dusus %44.8
+  yalniz long   yillik %  7.49 Sharpe  0.65 t= 1.70 artida ay %27 dusus %17.4
+  al-tut        yillik % 11.91 Sharpe  0.71 t= 1.87 artida ay %58 dusus %26.1
+  alfa yillik %-0.23 t=-0.04 beta 0.08 | sinyal-getiri korelasyonu -0.09
+  sans kontrolu: karistirmalarin %66'inden iyi
+  yillar strateji/al-tut %: {2020: (-28, 19), 2021: (25, 26), 2022: (18, -19), 2023: (-1, 19), 2024: (18, 18), 2025: (-8, 13), 2026: (-19, 6)}
+1 gun gec: yillik %  1.40 Sharpe  0.09 t= 0.24 artida ay %46 dusus %47.3

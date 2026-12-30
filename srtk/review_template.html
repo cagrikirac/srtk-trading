@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot işlemlerini inceleme</title>
+<style>
+:root{--bg:#d9d8d2;--panel:#eceae4;--ink:#23252d;--dim:#5d606b;--line:#bdbcb5;--accent:#3d57b8;--yes:#1f6b3a;--no:#9c2f35}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:16px 16px 40px}
+h1{font-size:20px;margin:0}
+p{margin:6px 0}
+.dim{color:var(--dim)}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+details{background:var(--panel);border-radius:8px;padding:10px 14px;margin:12px 0}
+summary{cursor:pointer;font-weight:600}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.dots button{width:36px;height:36px;padding:0}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.dots button{min-height:36px}
+button:hover{border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button[data-a=yes]{background:var(--yes);border-color:var(--yes);color:#fff}
+button[data-a=no]{background:var(--no);border-color:var(--no);color:#fff}
+button[data-a=unsure]{background:#5d606b;border-color:#5d606b;color:#fff}
+button[aria-current=true]{box-shadow:0 0 0 3px var(--accent)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 22px;margin:10px 0;font-variant-numeric:tabular-nums}
+.facts b{font-weight:600}
+.charts{display:grid;gap:14px}
+figure{margin:0}
+figcaption{font-weight:600;margin-bottom:4px}
+canvas{display:block;width:100%;height:340px;border:1px solid var(--line);border-radius:6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:8px 0}
+.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}
+.answer{background:var(--panel);border-radius:8px;padding:14px;margin-top:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+textarea{width:100%;min-height:70px;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px}
+.nav{display:flex;justify-content:space-between;gap:8px;margin-top:14px}
+.main{background:var(--accent);border-color:var(--accent);color:#fff}
+@media(min-width:1000px){.charts{grid-template-columns:1fr 1fr}.charts figure:first-child{grid-column:1/-1}}
+@media(max-width:600px){canvas{height:280px}.big button{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Bu işlemi alır mıydın?</h1><button id="copy" class="main">Cevapları kopyala</button></header>
+<p class="dim" id="status" role="status"></p>
+<details open><summary>Nasıl yapılacak?</summary>
+<p>Bot bu işlemlere girmiş. Grafikler tam giriş anında bitiyor, sonrası bilerek gizli. İşlemin nasıl bittiğine TradingView'dan bakmadan cevap ver.</p>
+<p>Her işlemde "Alırdım" veya "Almazdım" seç, almazdıysan sebebini işaretle. Bitince "Cevapları kopyala"ya bas ve metni gönder. Cevaplar bu cihazda saklanır.</p>
+<p>Saatler New York saatidir. Fiyatlar MT5'ten, FOREX.com'dan biraz farklı olabilir.</p></details>
+<nav class="dots" id="dots" aria-label="İşlemler"></nav>
+<div class="facts" id="facts"></div>
+<div class="legend" id="legend"></div>
+<div class="charts">
+<figure><figcaption>12 saatlik</figcaption><canvas id="h12"></canvas></figure>
+<figure><figcaption>1 saatlik</figcaption><canvas id="h1"></canvas></figure>
+<figure><figcaption>10 dakikalık</figcaption><canvas id="m10"></canvas></figure>
+</div>
+<section class="answer">
+<div class="row big" id="choice"></div>
+<div id="why"><p>Neden? Birden fazla seçebilirsin.</p><div class="row" id="reasons"></div></div>
+<label for="note">Not (istersen)</label>
+<textarea id="note" placeholder="Örnek: MB1 burada değil, bir önceki tepede"></textarea>
+<div class="nav"><button id="prev">Önceki</button><button id="next" class="main">Sonraki</button></div>
+</section>
+<textarea id="out" hidden readonly aria-label="Cevap metni" style="margin-top:14px;min-height:200px"></textarea>
+</main>
+<script>
+const D=/*DATA*/[];
+const E=[[10,'#4b1d9c'],[20,'#4f8a63'],[50,'#4a4a52'],[100,'#2f9e3f'],[200,'#c08a1e']];
+const CH=[['yes','Alırdım'],['no','Almazdım'],['unsure','Emin değilim']];
+const WHY=['12 saatlik bölge yanlış','Hacimli mum yok','MB1 / MB2 yanlış yerde','10 dakikalık yapı net değil','Trend çizgisi yanlış','Giriş veya stop yanlış yerde','Başka bir sebep'];
+const KEY='srtk-inceleme-1',$=i=>document.getElementById(i);
+let A={},n=0;
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}};
+const ans=()=>A[n]||(A[n]={a:'',w:[],t:''});
+const two=x=>String(x).padStart(2,'0');
+const day=(s,h)=>{const d=new Date(s*1000);return two(d.getUTCDate())+'.'+two(d.getUTCMonth()+1)+(h?' '+two(d.getUTCHours())+':'+two(d.getUTCMinutes()):'.'+d.getUTCFullYear())};
+
+function draw(id,v,T){
+  const c=$(id),r=c.getBoundingClientRect(),k=devicePixelRatio||1,W=r.width,H=r.height;
+  c.width=W*k;c.height=H*k;const g=c.getContext('2d');g.scale(k,k);
+  g.fillStyle='#d9d8d2';g.fillRect(0,0,W,H);
+  const R=70,B=24,top=14,N=v.bars.length,step=(W-R)/(N+4),X=i=>(i+.5)*step;
+  let lo=Math.min(T.stop,...v.bars.map(b=>b[2])),hi=Math.max(T.entry,T.stop,...v.bars.map(b=>b[1]));
+  lo=Math.min(lo,T.entry);const pad=(hi-lo)*.06;lo-=pad;hi+=pad;
+  const Y=p=>top+(hi-p)/(hi-lo)*(H-top-B),pr=p=>p.toFixed(T.digits);
+  g.font='12px "Segoe UI",sans-serif';g.textBaseline='middle';
+  g.fillStyle='#5d606b';g.strokeStyle='#c9c8c1';g.lineWidth=1;
+  for(let q=0;q<5;q++){const p=lo+(hi-lo)*(q+.5)/5,y=Y(p);g.beginPath();g.moveTo(0,y);g.lineTo(W-R,y);g.stroke();
+    if(Math.abs(y-Y(T.entry))>15&&Math.abs(y-Y(T.stop))>15)g.fillText(pr(p),W-R+6,y)}
+  g.textAlign='center';const ev=Math.ceil(96/step);
+  for(let i=Math.floor(ev/2);i<N;i+=ev)g.fillText(day(v.t[i],id!='h12'),Math.min(Math.max(X(i),42),W-R-42),H-B/2);
+  g.textAlign='left';
+  g.save();g.beginPath();g.rect(0,0,W-R,H-B);g.clip();
+  for(const b of v.boxes||[]){const x=X(b.a-v.first)-step/2,w=X(b.b-v.first)+step/2-x,y=Math.min(Y(b.y1),Y(b.y2)),h=Math.abs(Y(b.y1)-Y(b.y2));
+    g.fillStyle='rgba(74,111,214,.30)';g.fillRect(x,y,w,h)}
+  E.forEach(([p,col],j)=>{g.strokeStyle=col;g.lineWidth=1.3;g.beginPath();v.ema[j].forEach((e,i)=>i?g.lineTo(X(i),Y(e)):g.moveTo(X(i),Y(e)));g.stroke()});
+  const bw=Math.max(1,step*.68);
+  v.bars.forEach((b,i)=>{const x=X(i),up=b[3]>=b[0];g.strokeStyle='#17181d';g.lineWidth=1;
+    g.beginPath();g.moveTo(x,Y(b[1]));g.lineTo(x,Y(b[2]));g.stroke();
+    const y=Math.min(Y(b[0]),Y(b[3])),h=Math.max(1,Math.abs(Y(b[0])-Y(b[3])));
+    g.fillStyle=up?'#b3b6c0':'#3f414c';g.fillRect(x-bw/2,y,bw,h);if(bw>3)g.strokeRect(x-bw/2,y,bw,h)});
+  if(v.line){const a=v.line.a-v.first,e=N+2;g.strokeStyle='#23252d';g.lineWidth=1.6;g.beginPath();
+    g.moveTo(X(a),Y(v.line.y));g.lineTo(X(e),Y(v.line.y+v.line.slope*(e-a)));g.stroke()}
+  const tag=(s,x,y)=>{const w=g.measureText(s).width+10;x=Math.min(Math.max(x,2),W-R-w-2);y=Math.min(Math.max(y,11),H-B-11);
+    g.fillStyle='#23252d';g.fillRect(x,y-9,w,18);g.fillStyle='#fff';g.fillText(s,x+5,y)};
+  const up=T.side=='LONG';
+  for(const b of v.boxes||[])tag(b.name,X(b.a-v.first),Y(b.y1)+(up?-13:13));
+  if(v.top)tag(up?'12s tepe':'12s dip',X(v.top.bar-v.first)-28,Y(v.top.y)+(up?-13:13));
+  g.setLineDash([6,4]);for(const[p,col]of[[T.entry,'#1f6b3a'],[T.stop,'#9c2f35']]){g.strokeStyle=col;g.lineWidth=1.4;g.beginPath();g.moveTo(id=='h12'?X(N-6):0,Y(p));g.lineTo(W-R,Y(p));g.stroke()}
+  g.restore();
+  let ye=Y(T.entry),ys=Y(T.stop);if(Math.abs(ye-ys)<18){const m=(ye+ys)/2,s=ye<ys?-9:9;ye=m+s;ys=m-s}
+  for(const[p,y,col]of[[T.entry,ye,'#1f6b3a'],[T.stop,ys,'#9c2f35']]){g.fillStyle=col;g.fillRect(W-R+1,y-9,R-1,18);g.fillStyle='#fff';g.fillText(pr(p),W-R+6,y)}
+}
+function charts(){const T=D[n];draw('h12',T.h12,T);draw('h1',T.h1,T);draw('m10',T.m10,T)}
+function ui(){
+  const T=D[n],a=ans(),done=D.filter((_,i)=>A[i]&&A[i].a).length;
+  $('dots').innerHTML='';D.forEach((_,i)=>{const b=document.createElement('button');b.textContent=i+1;if(A[i]&&A[i].a)b.dataset.a=A[i].a;b.setAttribute('aria-current',i==n);b.setAttribute('aria-label','İşlem '+(i+1));b.onclick=()=>go(i);$('dots').append(b)});
+  $('status').textContent=done+' / '+D.length+' işlem cevaplandı';
+  $('facts').innerHTML=`<span><b>${n+1}. işlem</b></span><span>${T.sym=='XAGUSD'?'Gümüş (XAGUSD)':T.sym}</span><span><b>${T.side}</b></span><span>${T.kind=='2MB'?'2 MB ile giriş':'Trend çizgisi kırılımı + 1 MB'}</span><span>${day(T.time)} ${day(T.time,1).slice(6)}</span><span>Giriş ${T.entry.toFixed(T.digits)}</span><span>Stop ${T.stop.toFixed(T.digits)}</span>`;
+  $('choice').innerHTML='';CH.forEach(([k,t])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',a.a==k);if(a.a==k)b.dataset.a=k;b.onclick=()=>{a.a=k;save();ui()};$('choice').append(b)});
+  $('why').hidden=a.a!='no'&&a.a!='unsure';
+  $('reasons').innerHTML='';WHY.forEach(t=>{const b=document.createElement('button');b.className='chip';b.textContent=t;b.setAttribute('aria-pressed',a.w.includes(t));b.onclick=()=>{a.w=a.w.includes(t)?a.w.filter(x=>x!=t):[...a.w,t];save();ui()};$('reasons').append(b)});
+  $('note').value=a.t;$('prev').disabled=n==0;$('next').disabled=n==D.length-1;
+}
+function go(i){n=i;ui();charts();$('facts').scrollIntoView({block:'start'})}
+$('prev').onclick=()=>go(n-1);$('next').onclick=()=>go(n+1);
+$('note').oninput=e=>{ans().t=e.target.value;save()};
+$('copy').onclick=async()=>{
+  const name=Object.fromEntries(CH);
+  const s=D.map((T,i)=>{const a=A[i]||{a:'',w:[],t:''};return `${i+1}) ${T.sym} ${T.side} ${day(T.time)}: ${name[a.a]||'CEVAP YOK'}${a.a!='yes'&&a.w.length?' | '+a.w.join(', '):''}${a.t?' | Not: '+a.t.replace(/\s+/g,' '):''}`}).join('\n');
+  $('out').hidden=false;$('out').value=s;
+  try{await navigator.clipboard.writeText(s);$('status').textContent='Cevaplar kopyalandı, mesaja yapıştırıp gönderebilirsin.'}
+  catch(e){$('out').focus();$('out').select();$('out').scrollIntoView();$('status').textContent='Metni aşağıdaki kutudan kopyala.'}
+};
+$('legend').innerHTML=E.map(([p,c])=>`<span><i style="background:${c}"></i>EMA ${p}</span>`).join('')+'<span><i style="background:#1f6b3a"></i>Giriş</span><span><i style="background:#9c2f35"></i>Stop</span>';
+addEventListener('resize',charts);ui();charts();
+</script>
+</body>
+</html>

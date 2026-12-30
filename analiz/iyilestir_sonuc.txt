@@ -1,0 +1,20 @@
+TLT TEMEL (5, False, False) yillik % 4.23 Sharpe  0.75 t= 3.01 artida %63 dusus %12.3 | sirasi 9 / 12
+    (5, True, False) yillik % 3.91 Sharpe  0.96 t= 3.82 artida %41 dusus %6.9
+    (5, True, True) yillik % 3.40 Sharpe  0.93 t= 3.71 artida %41 dusus %5.1
+    (3, False, True) yillik % 3.46 Sharpe  0.89 t= 3.55 artida %61 dusus %6.3
+    (7, True, False) yillik % 4.21 Sharpe  0.85 t= 3.41 artida %37 dusus %6.4
+    (5, False, True) yillik % 4.01 Sharpe  0.83 t= 3.31 artida %63 dusus %7.3
+    izgara Sharpe medyan 0.79 en kotu 0.69
+    YURUYEN SECIM 2012-2022 yillik % 3.28 Sharpe  0.79 t= 2.61 artida %40 dusus %6.9
+    TEMEL ayni yillar         yillik % 4.21 Sharpe  0.77 t= 2.55 artida %61 dusus %9.1
+    SECILEN (5, True, False)
+GERIDE TEMEL (5, 'IEF', 'tam', False) yillik % 6.08 Sharpe  0.67 t= 2.69 artida %62 dusus %9.1 | sirasi 21 / 36
+    (5, 'TLT', 'esik', True) yillik % 6.23 Sharpe  1.02 t= 4.07 artida %65 dusus %6.9
+    (5, 'TLT', 'oranli', True) yillik % 6.03 Sharpe  1.00 t= 3.97 artida %64 dusus %6.5
+    (5, 'TLT', 'esik', False) yillik % 9.21 Sharpe  0.99 t= 3.93 artida %66 dusus %9.2
+    (5, 'TLT', 'oranli', False) yillik % 9.00 Sharpe  0.97 t= 3.86 artida %64 dusus %8.6
+    (7, 'TLT', 'esik', False) yillik % 9.36 Sharpe  0.96 t= 3.83 artida %62 dusus %16.5
+    izgara Sharpe medyan 0.73 en kotu 0.38
+    YURUYEN SECIM 2012-2022 yillik % 4.76 Sharpe  0.90 t= 2.98 artida %64 dusus %5.1
+    TEMEL ayni yillar         yillik % 4.12 Sharpe  0.76 t= 2.53 artida %61 dusus %5.9
+    SECILEN (5, 'TLT', 'esik', True)

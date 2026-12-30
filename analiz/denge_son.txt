@@ -1,0 +1,6 @@
+ASIL                  47 ay net % 3.91/yil Sharpe  0.55 t= 1.08 artida %49 dusus %8.9 | yari-yari % 3.21, fark t= 0.31 | IWM secilen ay 19
+  yillar %: {2023: 5.0, 2024: 1.2, 2025: 3.0, 2026: 6.1}
+  yalniz IWM aylari ort % 0.488 yalniz IEF aylari ort % 0.216
+  her ay IWM/her ay IEF yillik % 4.36 2.06
+  karistirmalarin % 66.12 inden iyi
+maliyet 2 kat         47 ay net % 2.71/yil Sharpe  0.38 t= 0.75 artida %49 dusus %10.3 | yari-yari % 2.01, fark t= 0.31 | IWM secilen ay 19

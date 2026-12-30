@@ -1,0 +1,15 @@
+iki yeni stratejinin korelasyonu 0.5 | 2023+ 0.48
+2007-2022 TLT filtresi: rastgele ay secimlerinin % 97.3 inden iyi | tahvil geride ay ort % 0.53 digerleri % 0.07 | GERIDE en iyi 3 ay cikinca yillik % 5.31 Sharpe  0.92 t= 3.65 artida %65 dusus %58.8
+   GERIDE yillar % {2007: 2.5, 2008: 8.5, 2009: 4.1, 2010: 2.1, 2011: 19.8, 2012: 13.6, 2013: 1.5, 2014: 5.4, 2015: -1.2, 2016: 8.9, 2017: 5.2, 2018: 11.6, 2019: 5.2, 2020: 2.4, 2021: 5.4, 2022: 4.2}
+   TLT yillar %    {2007: 5.0, 2008: 2.5, 2009: 6.3, 2010: 7.3, 2011: 5.0, 2012: 8.6, 2013: 0.3, 2014: 6.7, 2015: 2.2, 2016: 1.8, 2017: -0.7, 2018: 5.1, 2019: 3.9, 2020: 0.4, 2021: 2.9, 2022: 5.0}
+2023+ TLT filtresi: rastgele ay secimlerinin % 93.2 inden iyi | tahvil geride ay ort % 0.51 digerleri % -0.27 | GERIDE en iyi 3 ay cikinca yillik % 2.64 Sharpe  0.53 t= 1.01 artida %52 dusus %18.0
+   GERIDE yillar % {2023: 6.8, 2024: 10.7, 2025: 5.7, 2026: 2.4}
+   TLT yillar %    {2023: 2.4, 2024: 11.1, 2025: 3.3, 2026: -1.6}
+secmeden yari yari: 2007-22 yillik % 1.39 Sharpe  0.35 t= 1.40 artida %58 dusus %11.8 
+                    2023+   yillik % 2.47 Sharpe  0.53 t= 1.04 artida %51 dusus %4.6
+maliyet 2 kat 2023+: TLT yillik % 3.15 Sharpe  0.75 t= 1.49 artida %32 dusus %5.4 
+                     GERIDE yillik % 5.32 Sharpe  0.78 t= 1.55 artida %47 dusus %6.0
+KONTROL pencere 5 gun once: GERIDE yillik %-0.19 Sharpe -0.03 t=-0.12 artida %51 dusus %32.3 
+                             TLT    yillik %-0.43 Sharpe -0.10 t=-0.43 artida %31 dusus %26.4
+KONTROL pencere 10 gun once: GERIDE yillik % 0.36 Sharpe  0.05 t= 0.23 artida %49 dusus %36.8 
+                             TLT    yillik %-1.91 Sharpe -0.38 t=-1.71 artida %26 dusus %41.2

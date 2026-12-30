@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapalı test: 60 kurulum</title>
+<style>
+:root{--bg:#d9d8d2;--panel:#eceae4;--ink:#23252d;--dim:#5d606b;--line:#bdbcb5;--accent:#3d57b8;--yes:#1f6b3a;--no:#9c2f35;--half:#8a5a00}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+main{max-width:1240px;margin:auto;padding:16px 16px 40px}
+h1{font-size:20px;margin:0}
+p{margin:6px 0}
+.dim{color:var(--dim)}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+details{background:var(--panel);border-radius:8px;padding:10px 14px;margin:12px 0}
+summary{cursor:pointer;font-weight:600}
+button,input,textarea{font:inherit;color:inherit}
+button{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 16px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+.dots button{width:36px;min-height:36px;padding:0;font-size:14px}
+.dots button[data-s=done]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dots button[data-s=part]{border:2px dashed var(--no)}
+button[aria-current=true]{box-shadow:0 0 0 3px var(--accent)}
+.charts{display:grid;gap:14px}
+figure{margin:0;min-width:0}
+figcaption{display:flex;align-items:center;gap:6px;font-weight:600;margin-bottom:4px}
+figcaption span{flex:1}
+figcaption button{min-height:36px;width:40px;padding:0}
+canvas{display:block;width:100%;height:350px;border:1px solid var(--line);border-radius:6px;cursor:crosshair}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:8px 0}
+.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}
+.answer{background:var(--panel);border-radius:8px;padding:14px;margin-top:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}
+.fields label{font-weight:600}
+.fields small{display:block;font-weight:400;color:var(--dim)}
+.fields input{width:100%;min-height:44px;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:8px;padding:8px 10px;background:#fff;margin-top:4px}
+.fields input.on{outline:3px solid var(--accent)}
+textarea{width:100%;min-height:60px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px}
+.err{color:var(--no);font-weight:600;min-height:1.5em}
+.nav{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
+.main{background:var(--accent);border-color:var(--accent);color:#fff}
+@media(min-width:1000px){.charts{grid-template-columns:1fr 1fr}.charts figure:first-child{grid-column:1/-1}}
+@media(max-width:700px){canvas{height:290px}.fields{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Kapalı test: burada ne yapardın?</h1><button id="copy" class="main">Cevapları kopyala</button></header>
+<p class="dim" id="status" role="status"></p>
+<details open><summary>Nasıl yapılacak?</summary>
+<p>Grafikler karar anında kesik, sonrası yok. Parite ve tarih gizli, fiyat 100'e çevrildi. Bazılarında girilecek bir şey yok, girmemek de cevaptır.</p>
+<p>1. Long, Short veya Girmem seç. 2. Stop kutusuna dokun, sonra grafikte stop yerine tıkla. Fiyatı elle de yazabilirsin. 3. Kârı nasıl alacağını doldur.</p>
+<p>Giriş boşsa o anki fiyattan girilir. Fiyat yazarsan emir yaklaşık 3 işlem günü bekler. "Yarısını kapat" yazarsan orada yarısı kapanır, stop girişe çekilir. Son hedef boşsa stop her yeni 1 saatlik MB'nin arkasına taşınır.</p>
+<p>Hepsini sırayla yap, bilmediğini atlama. Cevaplar bu cihazda saklanır, ara verebilirsin.</p></details>
+<nav class="dots" id="dots" aria-label="Kurulumlar"></nav>
+<p id="facts"></p>
+<div class="legend" id="legend"></div>
+<div class="charts">
+<figure><figcaption><span>12 saatlik</span><button data-z="h12" data-d="1" aria-label="12 saatliği uzaklaştır">−</button><button data-z="h12" data-d="-1" aria-label="12 saatliği yakınlaştır">+</button></figcaption><canvas id="h12"></canvas></figure>
+<figure><figcaption><span>1 saatlik</span><button data-z="h1" data-d="1" aria-label="1 saatliği uzaklaştır">−</button><button data-z="h1" data-d="-1" aria-label="1 saatliği yakınlaştır">+</button></figcaption><canvas id="h1"></canvas></figure>
+<figure><figcaption><span>10 dakikalık</span><button data-z="m10" data-d="1" aria-label="10 dakikalığı uzaklaştır">−</button><button data-z="m10" data-d="-1" aria-label="10 dakikalığı yakınlaştır">+</button></figcaption><canvas id="m10"></canvas></figure>
+</div>
+<section class="answer">
+<div class="row" id="side"></div>
+<div class="fields" id="fields"></div>
+<p class="err" id="err" role="status"></p>
+<label for="note">Not (istersen)</label>
+<textarea id="note" placeholder="Örnek: trendline kırılımı net, MB1 solda"></textarea>
+<div class="nav"><button id="prev">Önceki</button><button id="next" class="main">Sonraki</button></div>
+</section>
+<textarea id="out" hidden readonly aria-label="Cevap metni" style="margin-top:14px;min-height:200px"></textarea>
+</main>
+<script>
+const D=/*DATA*/[];
+const E=[[10,'#4b1d9c'],[20,'#4f8a63'],[50,'#4a4a52'],[100,'#2f9e3f'],[200,'#c08a1e']];
+const F=[['entry','Giriş','boşsa şimdiki fiyat','#3d57b8'],['stop','Stop','zorunlu','#9c2f35'],['half','Yarısını kapat','boşsa kapatılmaz','#8a5a00'],['target','Son hedef','boşsa MB ile taşınır','#1f6b3a']];
+const S=[['LONG','Long'],['SHORT','Short'],['GİRMEM','Girmem']],DAYS=['Perşembe','Cuma','Cumartesi','Pazar','Pazartesi','Salı','Çarşamba'];
+const KEY='srtk-kapali-1',$=i=>document.getElementById(i),Z={h12:80,h1:130,m10:130},MAP={};
+let A={},n=0,sel='stop',hover=null;
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}};
+const ans=()=>A[n]||(A[n]={side:'',entry:'',stop:'',half:'',target:'',t:''});
+const num=s=>{s=String(s).trim().replace(',','.');return s===''?null:/^\d+(\.\d+)?$/.test(s)?+s:NaN};
+const two=x=>String(x).padStart(2,'0');
+function check(a){
+  if(!a||!a.side)return 'Long, Short veya Girmem seç.';
+  if(a.side=='GİRMEM')return '';
+  const v={};for(const[k,name]of F){v[k]=num(a[k]);if(Number.isNaN(v[k]))return name+' bir sayı olmalı.'}
+  if(v.stop==null)return 'Stop fiyatını koy.';
+  const s=a.side=='LONG'?1:-1,en=v.entry??100;
+  if((en-v.stop)*s<=0)return a.side=='LONG'?'Long için stop girişin altında olmalı.':'Short için stop girişin üstünde olmalı.';
+  if(v.half!=null&&(v.half-en)*s<=0)return 'Yarısını kapatacağın fiyat kâr yönünde olmalı.';
+  if(v.target!=null&&(v.target-(v.half??en))*s<=0)return 'Son hedef, giriş ve yarı hedeften daha ileride olmalı.';
+  return '';
+}
+function ago(m,id){m=Math.abs(m);if(id=='h12')return '−'+Math.round(m/1440)+' gün';const d=Math.floor(m/1440),h=Math.round(m%1440/60);return '−'+(d?d+' gün ':'')+h+' sa'}
+function draw(id){
+  const T=D[n],v=T[id],a=ans(),c=$(id),r=c.getBoundingClientRect(),k=devicePixelRatio||1,W=r.width,H=r.height;
+  c.width=W*k;c.height=H*k;const g=c.getContext('2d');g.scale(k,k);
+  g.fillStyle='#d9d8d2';g.fillRect(0,0,W,H);
+  const from=Math.max(0,v.b.length-Z[id]),b=v.b.slice(from),R=66,B=24,N=b.length,step=(W-R)/(N+4),X=i=>(i+.5)*step;
+  const L=a.side=='GİRMEM'?[]:F.map(([key,name,,col])=>({p:num(a[key]),name,col})).filter(x=>x.p);
+  let lo=Math.min(...b.map(x=>x[2])),hi=Math.max(...b.map(x=>x[1]));const span=hi-lo;
+  for(const x of L)if(x.p>lo-span*.6&&x.p<hi+span*.6){lo=Math.min(lo,x.p);hi=Math.max(hi,x.p)}
+  const pad=(hi-lo)*.07;lo-=pad;hi+=pad;const Y=p=>10+(hi-p)/(hi-lo)*(H-10-B);MAP[id]=y=>hi-(y-10)/(H-10-B)*(hi-lo);
+  g.font='12px "Segoe UI",sans-serif';g.textBaseline='middle';g.strokeStyle='#c9c8c1';g.fillStyle='#5d606b';
+  const tags=[{p:100,name:'Şimdi',col:'#23252d'},...L];
+  for(let q=0;q<6;q++){const p=lo+(hi-lo)*(q+.5)/6,y=Y(p);g.beginPath();g.moveTo(0,y);g.lineTo(W-R,y);g.stroke();
+    if(tags.every(t=>Math.abs(Y(t.p)-y)>16))g.fillText(p.toFixed(3),W-R+6,y)}
+  g.textAlign='center';const ev=Math.ceil(95/step);for(let i=Math.floor(ev/2);i<N;i+=ev)g.fillText(ago(v.t[from+i],id),Math.min(Math.max(X(i),36),W-R-36),H-B/2);g.textAlign='left';
+  g.save();g.beginPath();g.rect(0,0,W-R,H-B);g.clip();
+  E.forEach(([,col],j)=>{g.strokeStyle=col;g.lineWidth=1.3;g.beginPath();v.e[j].slice(from).forEach((e,i)=>i?g.lineTo(X(i),Y(e)):g.moveTo(X(i),Y(e)));g.stroke()});
+  const bw=Math.max(1,step*.68);g.lineWidth=1;
+  b.forEach((x,i)=>{const q=X(i);g.strokeStyle='#17181d';g.beginPath();g.moveTo(q,Y(x[1]));g.lineTo(q,Y(x[2]));g.stroke();
+    const y=Math.min(Y(x[0]),Y(x[3])),h=Math.max(1,Math.abs(Y(x[0])-Y(x[3])));g.fillStyle=x[3]>=x[0]?'#b3b6c0':'#3f414c';g.fillRect(q-bw/2,y,bw,h);if(bw>3)g.strokeRect(q-bw/2,y,bw,h)});
+  g.setLineDash([6,4]);for(const t of tags){g.strokeStyle=t.col;g.lineWidth=t.name=='Şimdi'?1:1.6;g.beginPath();g.moveTo(0,Y(t.p));g.lineTo(W-R,Y(t.p));g.stroke();if(t.name!='Şimdi'){g.fillStyle=t.col;g.fillText(t.name,6,Y(t.p)-9)}}
+  if(hover&&hover.id==id){g.strokeStyle='#5d606b';g.lineWidth=1;g.beginPath();g.moveTo(0,hover.y);g.lineTo(W-R,hover.y);g.moveTo(hover.x,0);g.lineTo(hover.x,H);g.stroke()}
+  g.restore();
+  const label=(p,y,col)=>{g.fillStyle=col;g.fillRect(W-R+1,y-9,R-1,18);g.fillStyle='#fff';g.fillText(p.toFixed(3),W-R+6,y)};
+  for(const t of tags)if(Y(t.p)>0&&Y(t.p)<H-B)label(t.p,Y(t.p),t.col);
+  if(hover&&hover.id==id&&hover.y<H-B)label(MAP[id](hover.y),hover.y,'#5d606b');
+}
+const charts=()=>['h12','h1','m10'].forEach(draw);
+function marks(){
+  $('dots').innerHTML='';D.forEach((_,i)=>{const b=document.createElement('button'),a=A[i],used=a&&(a.side||a.stop);b.textContent=i+1;if(used)b.dataset.s=check(a)?'part':'done';b.setAttribute('aria-current',i==n);b.setAttribute('aria-label','Kurulum '+(i+1)+(used?check(a)?', eksik':', tamam':''));b.onclick=()=>go(i);$('dots').append(b)});
+  $('status').textContent=D.filter((_,i)=>A[i]&&!check(A[i])).length+' / '+D.length+' kurulum tamam';
+  const a=ans();$('err').textContent=a.side?check(a):'';
+}
+function ui(){
+  const T=D[n],a=ans(),d=Math.floor(T.clock/1440),m=T.clock%1440;
+  $('facts').innerHTML=`<b>${n+1}. kurulum</b> · ${DAYS[d]} ${two(Math.floor(m/60))}:${two(m%60)} (New York saati) · Şimdiki fiyat <b>100.000</b>`;
+  $('side').innerHTML='';S.forEach(([k,t])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',a.side==k);b.onclick=()=>{a.side=k;save();ui();charts()};$('side').append(b)});
+  $('fields').hidden=!a.side||a.side=='GİRMEM';$('fields').innerHTML='';
+  F.forEach(([k,name,hint,col])=>{const l=document.createElement('label'),i=document.createElement('input');l.textContent=name;const s=document.createElement('small');s.textContent=hint;l.append(s,i);l.style.setProperty('--c',col);
+    i.inputMode='decimal';i.value=a[k];i.dataset.k=k;i.className=k==sel?'on':'';i.onfocus=()=>{sel=k;document.querySelectorAll('#fields input').forEach(x=>x.classList.toggle('on',x==i))};
+    i.oninput=()=>{a[k]=i.value;save();marks();charts()};$('fields').append(l)});
+  $('note').value=a.t;$('prev').disabled=n==0;$('next').disabled=n==D.length-1;marks();
+}
+function go(i){n=i;sel='stop';hover=null;ui();charts();$('facts').scrollIntoView({block:'start'})}
+for(const id of['h12','h1','m10']){const c=$(id),at=e=>{const r=c.getBoundingClientRect();return{id,x:e.clientX-r.left,y:e.clientY-r.top}};
+  c.onpointermove=e=>{if(e.pointerType=='mouse'){hover=at(e);draw(id)}};c.onpointerleave=()=>{hover=null;draw(id)};
+  c.onclick=e=>{const a=ans();if(!a.side||a.side=='GİRMEM'){$('err').textContent='Önce Long veya Short seç, sonra grafiğe tıkla.';return}a[sel]=MAP[id](at(e).y).toFixed(3);save();ui();charts()}}
+document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{const id=b.dataset.z,max=D[n][id].b.length;Z[id]=Math.max(30,Math.min(max,Math.round(Z[id]*(b.dataset.d>0?1.35:.74))));draw(id)});
+$('prev').onclick=()=>go(n-1);$('next').onclick=()=>go(n+1);
+$('note').oninput=e=>{ans().t=e.target.value;save()};
+$('copy').onclick=async()=>{
+  const bad=D.map((_,i)=>i).filter(i=>check(A[i]));
+  const s=D.map((_,i)=>{const a=A[i],p=k=>num(a[k]).toFixed(3),note=a&&a.t?' | not: '+a.t.replace(/\s+/g,' '):'';if(check(a))return`${i+1}) CEVAP YOK${note}`;if(a.side=='GİRMEM')return`${i+1}) GİRMEM${note}`;
+    return`${i+1}) ${a.side} | giriş ${a.entry.trim()?p('entry'):'ŞİMDİ'} | stop ${p('stop')} | yarı ${a.half.trim()?p('half'):'YOK'} | hedef ${a.target.trim()?p('target'):'MB'}${note}`}).join('\n');
+  const miss=bad.length?` ${bad.length} kurulum eksik: ${bad.slice(0,8).map(i=>i+1).join(', ')}${bad.length>8?'…':''}`:'';
+  $('out').hidden=false;$('out').value=s;
+  try{await navigator.clipboard.writeText(s);$('status').textContent='Cevaplar kopyalandı, mesaja yapıştırıp gönder.'+miss}
+  catch(e){$('out').focus();$('out').select();$('status').textContent='Metni en alttaki kutudan kopyala.'+miss}
+};
+$('legend').innerHTML=E.map(([p,c])=>`<span><i style="background:${c}"></i>EMA ${p}</span>`).join('');
+addEventListener('resize',charts);ui();charts();
+</script>
+</body>
+</html>

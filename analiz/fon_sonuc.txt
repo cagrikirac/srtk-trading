@@ -1,0 +1,13 @@
+ay sayisi 193 2007-02-01 2023-02-01 | kontrol: nakit yillik % 0.98
+GTAA AL-TUT      yillik   3.88 nakit_ustu   4.00 sharpe   0.30 t   1.17 dusus  40.01
+GTAA 10 ay ASIL yillik   3.46 nakit_ustu   2.96 sharpe   0.42 t   1.61 dusus  15.40 | kaydirmalarin %83'inden iyi | yillik el degistirme 1.8x
+    yil (strateji/al-tut, %): 2008:-2/-22 2009:+9/+17 2010:-1/+14 2011:-0/+0 2012:-3/+10 2013:+11/+9 2014:-2/-5 2015:-3/-8 2016:+7/+12 2017:+10/+12 2018:+1/-10 2019:+4/+18 2020:+7/+10 2021:+14/+15 2022:-0/-7 2023:+2/+5
+GTAA  6 ay      yillik   2.87 nakit_ustu   2.36 sharpe   0.35 t   1.34 dusus  10.42 | kaydirmalarin %74'inden iyi | yillik el degistirme 2.9x
+GTAA  8 ay      yillik   2.90 nakit_ustu   2.43 sharpe   0.33 t   1.28 dusus  15.57 | kaydirmalarin %73'inden iyi | yillik el degistirme 2.3x
+GTAA 12 ay      yillik   2.77 nakit_ustu   2.26 sharpe   0.34 t   1.31 dusus  15.06 | kaydirmalarin %73'inden iyi | yillik el degistirme 2.0x
+GEM AL-TUT      yillik   5.74 nakit_ustu   6.93 sharpe   0.35 t   1.34 dusus  51.49
+GEM 12 ay ASIL yillik   3.42 nakit_ustu   3.58 sharpe   0.26 t   1.02 dusus  27.44 | kaydirmalarin %43'inden iyi | yillik el degistirme 5.4x
+    yil (strateji/al-tut, %): 2008:+12/-33 2009:-1/+30 2010:+18/+17 2011:-17/-7 2012:+15/+17 2013:+20/+27 2014:-6/+0 2015:-2/-4 2016:+18/+14 2017:+12/+20 2018:-2/-14 2019:-1/+26 2020:-3/+15 2021:+15/+12 2022:-19/-17 2023:+3/+8
+GEM  6 ay      yillik   3.80 nakit_ustu   4.05 sharpe   0.28 t   1.09 dusus  26.63 | kaydirmalarin %48'inden iyi | yillik el degistirme 7.1x
+GEM  9 ay      yillik   0.60 nakit_ustu   1.13 sharpe   0.07 t   0.28 dusus  42.84 | kaydirmalarin %14'inden iyi | yillik el degistirme 4.9x
+geleceðe bakma: 0

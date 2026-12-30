@@ -1,0 +1,12 @@
+EURJPY   samuray   192 -0.064+-0.123 | mevcut bot    85 -0.157+-0.191
+GBPJPY   samuray   199  0.101+-0.128 | mevcut bot    78  0.129+-0.224
+AUDJPY   samuray   196  0.182+-0.131 | mevcut bot    86 -0.176+-0.137
+NZDUSD   samuray   227  0.083+-0.120 | mevcut bot   104 -0.160+-0.098
+EURGBP   samuray   179  0.026+-0.132 | mevcut bot    81 -0.319+-0.155
+EURCHF   samuray   179 -0.039+-0.130 | mevcut bot    90 -0.187+-0.148
+HEPSI samuray  1172  0.051+-0.052 t= 0.98 kazanan % 28 toplam 59.9
+rastgeleden fark 0.078 +- 0.05
+mevcut bot   524 -0.148+-0.065
+2022 oncesi | sonrasi   694  0.183+-0.070 |   478 -0.140+-0.076
+LONG   593  0.192+-0.076
+SHORT   579 -0.093+-0.070

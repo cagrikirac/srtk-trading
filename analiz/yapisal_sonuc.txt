@@ -1,0 +1,23 @@
+1) AY SONU HEDGE (gunluk)
+  ASIL son gun net                    184 gozlem ort %-0.0488 t=-1.54 artida %47
+  ASIL son gun maliyetsiz             184 gozlem ort %-0.0398 t=-1.25 artida %47
+  fark > %2 net                       164 gozlem ort %-0.0017 t=-0.04 artida %49
+  fark > %2 maliyetsiz                164 gozlem ort % 0.0073 t= 0.18 artida %49
+  son 2 gun net                       184 gozlem ort %-0.0451 t=-1.03 artida %52
+  son 2 gun maliyetsiz                184 gozlem ort %-0.0360 t=-0.82 artida %52
+2) FIX DONUSU (24 piyasa, M1; ay kumeli)
+  SON GUN 15dk->1saat                 1390 islem net % 0.0000 t=  0.01 | maliyetsiz % 0.0114 (t~1.70)
+  SON GUN 1saat->ertesi gun           1393 islem net % 0.0290 t=  0.85 | maliyetsiz % 0.0403 (t~1.19)
+  diger gun 15dk->1saat              28799 islem net %-0.0026 t= -1.51 | maliyetsiz % 0.0087 (t~4.98)
+  diger gun 1saat->ertesi gun        28892 islem net %-0.0125 t= -1.53 | maliyetsiz %-0.0012 (t~-0.14)
+3) ALTIN/GUMUS
+  250 gun z2.0 ASIL giris  13 aylik ort %-0.052 t=-0.68 | brut yillik %-0.27 | en buyuk dusus %16.9 (toplam %-7.7)
+  120 gun z2.0      giris  24 aylik ort %-0.074 t=-1.02 | brut yillik %-0.57 | en buyuk dusus %19.4 (toplam %-10.9)
+  500 gun z2.0      giris   7 aylik ort %0.010 t= 0.12 | brut yillik %0.47 | en buyuk dusus %10.7 (toplam %1.5)
+  250 gun z1.5      giris  15 aylik ort %-0.060 t=-0.73 | brut yillik %-0.31 | en buyuk dusus %20.7 (toplam %-8.9)
+  250 gun z2.5      giris  11 aylik ort %-0.004 t=-0.05 | brut yillik %0.23 | en buyuk dusus %11.5 (toplam %-0.5)
+4) SAD
+  EURUSD aylik net                    186 gozlem ort %-0.0883 t=-0.43 artida %51
+     yaz short katkisi % 2.9 kis long katkisi % -19.4
+  GBPUSD aylik net                    186 gozlem ort %-0.2224 t=-1.00 artida %48
+     yaz short katkisi % 0.5 kis long katkisi % -41.9

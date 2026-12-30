@@ -1,0 +1,44 @@
+ASIL SINAV: 19 ETF
+EMA stratejisi     2595 islem     4.3R  ort  0.002 +-0.031 (t= 0.05)  maliyetsiz  0.092  kazanan %38
+  2016 oncesi      1314 islem    85.0R  ort  0.065 +-0.045 (t= 1.43)  maliyetsiz  0.146  kazanan %40
+  2016 sonrasi     1281 islem   -80.7R  ort -0.063 +-0.043 (t=-1.48)  maliyetsiz  0.036  kazanan %35
+  long             1648 islem    71.6R  ort  0.043 +-0.041 (t= 1.06)  maliyetsiz  0.162  kazanan %40
+  short             947 islem   -67.3R  ort -0.071 +-0.062 (t=-1.15)  maliyetsiz -0.030  kazanan %34
+  hisse            1491 islem     1.0R  ort  0.001 +-0.050 (t= 0.01)  maliyetsiz  0.070  kazanan %38
+  tahvil            534 islem   -24.1R  ort -0.045 +-0.072 (t=-0.63)  maliyetsiz  0.144  kazanan %35
+  emtia             446 islem    33.1R  ort  0.074 +-0.062 (t= 1.20)  maliyetsiz  0.121  kazanan %38
+  emlak             124 islem    -5.7R  ort -0.046 +-0.093 (t=-0.49)  maliyetsiz  0.023  kazanan %38
+%0,5 riskle: yilda %-0.1, en buyuk dusus %50 (26 yil, yalniz kapanan islemler, faiz geliri haric)
+
+GERI CEKILME ISE YARIYOR MU
+H hemen giris      5353 islem  -110.6R  ort -0.021 +-0.027 (t=-0.77)  maliyetsiz  0.064  kazanan %37
+%0,5 riskle: yilda %-2.4, en buyuk dusus %69 (26 yil, yalniz kapanan islemler, faiz geliri haric)
+R rastgele giris  111119 islem -2514.0R  ort -0.023 +-0.025 (t=-0.91)  maliyetsiz  0.069  kazanan %37
+EMA                rastgele giristen fark +0.074R +-0.026 (t=2.86)
+H                  rastgele giristen fark +0.110R +-0.026 (t=4.30)
+
+ETF TEK TEK
+SPY                 135 islem    13.9R  ort  0.103 +-0.104 (t= 0.99)  maliyetsiz  0.210  kazanan %41
+QQQ                 135 islem    24.6R  ort  0.182 +-0.093 (t= 1.96)  maliyetsiz  0.256  kazanan %41
+IWM                 146 islem    -9.4R  ort -0.065 +-0.081 (t=-0.80)  maliyetsiz -0.002  kazanan %37
+EFA                 149 islem    -3.5R  ort -0.024 +-0.086 (t=-0.27)  maliyetsiz  0.063  kazanan %42
+EEM                 148 islem    -0.6R  ort -0.004 +-0.094 (t=-0.04)  maliyetsiz  0.060  kazanan %42
+EWJ                 165 islem     2.6R  ort  0.016 +-0.090 (t= 0.17)  maliyetsiz  0.091  kazanan %36
+EWG                 164 islem   -10.3R  ort -0.063 +-0.091 (t=-0.69)  maliyetsiz  0.001  kazanan %37
+EWU                 161 islem   -27.3R  ort -0.170 +-0.076 (t=-2.24)  maliyetsiz -0.094  kazanan %32
+EWZ                 147 islem    15.2R  ort  0.104 +-0.097 (t= 1.07)  maliyetsiz  0.143  kazanan %39
+FXI                 141 islem    -4.1R  ort -0.029 +-0.092 (t=-0.32)  maliyetsiz  0.016  kazanan %38
+TLT                 151 islem    -3.6R  ort -0.024 +-0.095 (t=-0.25)  maliyetsiz  0.062  kazanan %35
+IEF                 137 islem     0.0R  ort  0.000 +-0.124 (t= 0.00)  maliyetsiz  0.211  kazanan %35
+LQD                 122 islem    -6.5R  ort -0.054 +-0.122 (t=-0.44)  maliyetsiz  0.165  kazanan %35
+TIP                 124 islem   -14.0R  ort -0.113 +-0.095 (t=-1.19)  maliyetsiz  0.147  kazanan %35
+USO                 119 islem     7.5R  ort  0.063 +-0.150 (t= 0.42)  maliyetsiz  0.097  kazanan %37
+UNG                 112 islem    12.3R  ort  0.110 +-0.118 (t= 0.93)  maliyetsiz  0.128  kazanan %40
+DBA                 103 islem    23.0R  ort  0.223 +-0.113 (t= 1.98)  maliyetsiz  0.311  kazanan %44
+DBB                 112 islem    -9.8R  ort -0.087 +-0.106 (t=-0.82)  maliyetsiz -0.033  kazanan %33
+VNQ                 124 islem    -5.7R  ort -0.046 +-0.093 (t=-0.49)  maliyetsiz  0.023  kazanan %38
+
+YALNIZCA BILGI (gecmisi daha once kullanildi)
+GLD+SLV             243 islem    43.0R  ort  0.177 +-0.113 (t= 1.57)  maliyetsiz  0.242  kazanan %37
+MT5 metal           183 islem    11.7R  ort  0.064 +-0.116 (t= 0.55)  maliyetsiz  0.133  kazanan %34
+MT5 doviz          1169 islem  -182.0R  ort -0.156 +-0.038 (t=-4.12)  maliyetsiz -0.031  kazanan %32

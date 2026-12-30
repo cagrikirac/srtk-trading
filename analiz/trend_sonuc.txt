@@ -1,0 +1,32 @@
+XPTUSD                117 islem   -12.0R ort -0.103+-0.113 maliyetsiz -0.014 kazanan %36 2015-03-30 
+XPDUSD                107 islem    -6.5R ort -0.061+-0.118 maliyetsiz  0.042 kazanan %35 2015-03-30 
+XAUUSD                 79 islem    16.0R ort  0.203+-0.189 maliyetsiz  0.278 kazanan %43 2019-02-08 (bakilmis)
+XAGUSD                 98 islem     9.5R ort  0.097+-0.167 maliyetsiz  0.159 kazanan %38 2017-03-20 (bakilmis)
+EURJPY                219 islem   -40.9R ort -0.187+-0.074 maliyetsiz -0.083 kazanan %30 2007-09-07 
+GBPJPY                214 islem   -15.7R ort -0.073+-0.083 maliyetsiz  0.028 kazanan %32 2007-09-07 
+AUDJPY                212 islem   -14.2R ort -0.067+-0.085 maliyetsiz  0.024 kazanan %30 2007-08-16 
+NZDUSD                208 islem   -25.6R ort -0.123+-0.078 maliyetsiz -0.023 kazanan %31 2007-09-10 
+EURGBP                214 islem   -63.5R ort -0.297+-0.067 maliyetsiz -0.147 kazanan %25 2007-08-31 
+EURCHF                190 islem   -21.8R ort -0.115+-0.191 maliyetsiz  0.171 kazanan %24 2007-08-23 
+USDMXN                226 islem   -24.7R ort -0.109+-0.117 maliyetsiz -0.002 kazanan %31 2007-07-23 
+USDNOK                206 islem   -27.1R ort -0.132+-0.098 maliyetsiz -0.015 kazanan %32 2007-08-23 
+USDSEK                245 islem   -35.9R ort -0.147+-0.078 maliyetsiz -0.015 kazanan %33 1998-04-15 
+USDJPY                 76 islem    -3.4R ort -0.044+-0.160 maliyetsiz  0.087 kazanan %33 2019-05-09 (bakilmis)
+GBPUSD                103 islem   -12.1R ort -0.118+-0.087 maliyetsiz  0.013 kazanan %36 2017-02-20 (bakilmis)
+EURUSD                 81 islem   -10.4R ort -0.128+-0.095 maliyetsiz  0.025 kazanan %43 2019-06-10 (bakilmis)
+AUDUSD                 68 islem     6.0R ort  0.088+-0.142 maliyetsiz  0.218 kazanan %44 2019-07-08 (bakilmis)
+USDCAD                 88 islem   -14.5R ort -0.165+-0.111 maliyetsiz -0.002 kazanan %36 2019-04-09 (bakilmis)
+USDCHF                 75 islem    -9.9R ort -0.133+-0.130 maliyetsiz  0.014 kazanan %29 2019-06-10 (bakilmis)
+ASIL SINAV           2158 islem  -287.9R ort -0.133+-0.031 maliyetsiz -0.007 kazanan %30
+  2021 oncesi        1438 islem   -96.9R ort -0.067+-0.043 maliyetsiz  0.062 kazanan %32
+  2021 sonrasi        720 islem  -191.0R ort -0.265+-0.037 maliyetsiz -0.144 kazanan %27
+  long               1099 islem  -105.7R ort -0.096+-0.044 maliyetsiz  0.026 kazanan %31
+  short              1059 islem  -182.2R ort -0.172+-0.044 maliyetsiz -0.041 kazanan %30
+  platin+paladyum     224 islem   -18.5R ort -0.083+-0.081 maliyetsiz  0.013 kazanan %35
+  yeni doviz         1934 islem  -269.3R ort -0.139+-0.033 maliyetsiz -0.009 kazanan %30
+bakilmislar           668 islem   -18.9R ort -0.028+-0.049 maliyetsiz  0.095 kazanan %38
+  altin+gumus         177 islem    25.5R ort  0.144+-0.125 maliyetsiz  0.212 kazanan %40
+  doviz               491 islem   -44.4R ort -0.090+-0.049 maliyetsiz  0.052 kazanan %37
+HEPSI                2826 islem  -306.7R ort -0.109+-0.026 maliyetsiz  0.017 kazanan %32
+  2021 oncesi        1610 islem  -100.0R ort -0.062+-0.040 maliyetsiz  0.066 kazanan %32
+  2021 sonrasi       1216 islem  -206.7R ort -0.170+-0.032 maliyetsiz -0.048 kazanan %32

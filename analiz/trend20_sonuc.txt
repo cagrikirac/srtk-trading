@@ -1,0 +1,13 @@
+bolunme [('EEM', '2008-07-24', 3, np.float64(-0.035)), ('EWJ', '2016-11-07', 4, np.float64(0.006)), ('EWU', '2016-11-07', 2, np.float64(0.014)), ('USO', '2020-04-29', 8, np.float64(0.039))] | son gun 2023-02-17
+ASIL 12 ay                 Sharpe  0.06 t  0.23 | %10 oynaklikta yillik net %  0.6 dusus %24.1 | maliyetsiz Sharpe  0.17
+   ilk ay 2008-02 ay 181 | yillar %: {2008: 19, 2009: -10, 2010: 0, 2011: -5, 2012: -4, 2013: 7, 2014: -1, 2015: 8, 2016: -12, 2017: 5, 2018: -6, 2019: -3, 2020: 8, 2021: -4, 2022: 8, 2023: -3}
+   sinif katkisi (brut toplam): {'borsa': 0.23, 'tahvil': 0.12, 'emtia': 0.17, 'doviz': -0.02}
+   artida piyasa 15 / 20 {'IWM': 0.07, 'EFA': 0.03, 'EEM': 0.02, 'EWJ': 0.05, 'EWG': 0.01, 'EWU': 0.05, 'TLT': 0.02, 'IEF': 0.1, 'DBC': 0.07, 'DBB': 0.05, 'USO': 0.07, 'XAUUSD': 0.01, 'XAGUSD': -0.03, 'EURUSD': -0.04, 'GBPUSD': -0.07, 'USDJPY': 0.16, 'AUDUSD': 0.02, 'USDCAD': 0.01, 'USDCHF': -0.09, 'NZDUSD': -0.01}
+1 ay                       Sharpe -0.31 t -1.21 | %10 oynaklikta yillik net % -3.1 dusus %69.0 | maliyetsiz Sharpe -0.12
+3 ay                       Sharpe -0.05 t -0.19 | %10 oynaklikta yillik net % -0.5 dusus %51.8 | maliyetsiz Sharpe  0.08
+6 ay                       Sharpe  0.17 t  0.66 | %10 oynaklikta yillik net %  1.7 dusus %38.0 | maliyetsiz Sharpe  0.30
+1/3/12 karisik             Sharpe -0.07 t -0.27 | %10 oynaklikta yillik net % -0.7 dusus %45.4 | maliyetsiz Sharpe  0.06
+12 ay, sinif esit          Sharpe  0.09 t  0.35 | %10 oynaklikta yillik net %  0.9 dusus %28.1 | maliyetsiz Sharpe  0.20
+hep long (kiyas)           Sharpe  0.05 t  0.20 | %10 oynaklikta yillik net %  0.5 dusus %28.5 | maliyetsiz Sharpe  0.12
+rastgele gecmis (maliyetsiz): ort Sharpe 0.00, %95 siniri 0.44; ASIL net 0.06 denemelerin %60'inden iyi
+gelecege bakma farki 0.0

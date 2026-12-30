@@ -1,0 +1,19 @@
+SINAV 1 TLT ay 47
+   temel  yillik % 2.76 Sharpe  0.46 t= 0.90 artida %49 dusus %6.1
+   yeni   yillik % 3.91 Sharpe  0.93 t= 1.84 artida %34 dusus %4.5 | fark t 0.54
+SINAV 1 GERIDE ay 47
+   temel  yillik % 3.58 Sharpe  0.50 t= 0.99 artida %49 dusus %9.0
+   yeni   yillik % 6.52 Sharpe  0.96 t= 1.90 artida %55 dusus %5.7 | fark t 1.62
+SINAV 2 EEM
+   temel  yillik % 8.21 Sharpe  0.79 t= 3.52 artida %61 dusus %7.0
+   yeni   yillik % 7.24 Sharpe  1.17 t= 5.21 artida %63 dusus %6.3
+SINAV 2 EWJ
+   temel  yillik % 4.87 Sharpe  0.75 t= 3.36 artida %58 dusus %14.9
+   yeni   yillik % 4.93 Sharpe  0.86 t= 3.84 artida %59 dusus %19.6
+SINAV 2 EWG
+   temel  yillik % 5.01 Sharpe  0.53 t= 2.38 artida %61 dusus %22.4
+   yeni   yillik % 4.97 Sharpe  0.76 t= 3.37 artida %62 dusus %14.4
+SINAV 2 EWU
+   temel  yillik % 7.10 Sharpe  0.85 t= 3.77 artida %62 dusus %7.5
+   yeni   yillik % 5.46 Sharpe  0.92 t= 4.12 artida %63 dusus %16.6
+SINAV 2 iyilesen 4 / 4
